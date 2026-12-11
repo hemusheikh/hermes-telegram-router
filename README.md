@@ -33,6 +33,4 @@ Compatibility with Hermes has only been checked offline. Run `--verify-host` bef
 - The host hook can **fail open** if Hermes skips it or catches callback failure; this plugin is **not** a hard security or dollar-budget boundary. Native one-turn rollback and restoration are best effort and depend on the host's private contracts.
 - Live Hermes, Telegram, model availability, billing and message delivery were not verified in this release pass. Never use a local static check as proof of production compatibility.
 
-## More tools
-
-[Centro Command on Gumroad](https://centrofounder.gumroad.com)
+More tools: https://centrofounder.gumroad.com
