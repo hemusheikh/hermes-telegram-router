@@ -1,0 +1,4 @@
+name: hermes-telegram-router
+version: 4.2.0
+description: Authorized private Telegram task router with one-turn model selection and confirmation for premium tasks.
+entry_point: register

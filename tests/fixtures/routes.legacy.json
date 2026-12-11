@@ -1,0 +1,107 @@
+{
+  "routes": {
+    "legal": {
+      "model": "anthropic/claude-fable-5.1",
+      "effort": "max",
+      "premium": true,
+      "pattern": "legal|lawyer|avvocato|querela|denuncia|sfratto|tribunale|giudice|pec|normattiva|contratt[oi]|contenzioso|legal\\s+memo|court",
+      "contains": [
+        "আইন",
+        "আইনি",
+        "মামলা",
+        "মোকদ্দমা",
+        "আদালত",
+        "উকিল",
+        "লিগাল",
+        "পেক",
+        "কুয়েরেলা"
+      ]
+    },
+    "legal-review": {
+      "model": "anthropic/claude-opus-5.5",
+      "effort": "max",
+      "premium": true
+    },
+    "code": {
+      "model": "xiaomi/mimo-v2.6-pro",
+      "effort": "high",
+      "premium": false,
+      "pattern": "code|coding|bugs?|python|github|repos?|repository|terminal|api|hermes|bash|shell|scripts?|syntax|spec|specification|unit\\s+tests?|debug|refactor",
+      "contains": [
+        "কোড",
+        "টার্মিনাল",
+        "স্ক্রিপ্ট",
+        "সেটআপ",
+        "পাইথন",
+        "ডিবাগ"
+      ]
+    },
+    "code-pro": {
+      "model": "anthropic/claude-sonnet-5.5",
+      "effort": "xhigh",
+      "premium": true,
+      "pattern": "security\\s+audit|security\\s+vulnerabilit(?:y|ies)|production\\s+incident|database\\s+migration|critical\\s+bug|deploy(?:ment)?|ci/cd",
+      "contains": [
+        "ডিপ্লয়",
+        "প্রোডাকশন বাগ",
+        "সিকিউরিটি অডিট"
+      ]
+    },
+    "research": {
+      "model": "google/gemini-4-argon",
+      "effort": "high",
+      "premium": true,
+      "pattern": "research|ricerca|fonti|sources?|fact[ -]?check|literature\\s+review",
+      "contains": [
+        "গবেষণা",
+        "রিসার্চ",
+        "সার্চ",
+        "তথ্য খুঁজ"
+      ]
+    },
+    "work": {
+      "model": "openai/gpt-6.1-sol",
+      "effort": "high",
+      "premium": true,
+      "pattern": "business|marketing|pizze?|pizzeria|fattura|invoice|clienti|lavoro|sales",
+      "contains": [
+        "ব্যবসা",
+        "পিজ্জা",
+        "ওয়ার্ক",
+        "মার্কেটিং"
+      ]
+    },
+    "finance": {
+      "model": "google/gemini-4-argon",
+      "effort": "high",
+      "premium": true,
+      "pattern": "inps|tax|tasse|creditori?|fiscale|previdenziale|iva|bilancio|tributario|payroll|debts?|cashflow",
+      "contains": [
+        "ঋণ",
+        "ট্যাক্স",
+        "দেনা",
+        "ইনপিএস",
+        "করের হিসাব"
+      ]
+    },
+    "vision": {
+      "model": "google/gemini-4-argon",
+      "effort": "high",
+      "premium": true
+    },
+    "cheap": {
+      "model": "xiaomi/mimo-v2.6-pro",
+      "effort": "medium",
+      "premium": false
+    }
+  },
+  "match_order": [
+    "legal",
+    "finance",
+    "code-pro",
+    "research",
+    "code",
+    "work"
+  ],
+  "fallback": "cheap"
+}

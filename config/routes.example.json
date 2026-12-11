@@ -1,0 +1,18 @@
+{
+  "routes": {
+    "research": {
+      "model": "REPLACE_ME",
+      "effort": "high",
+      "premium": true,
+      "keywords": ["research", "fact check", "sources", "ricerca", "verifica", "fonti"]
+    },
+    "draft": {
+      "model": "REPLACE_ME",
+      "effort": "medium",
+      "premium": true,
+      "keywords": ["draft", "summarize", "edit", "bozza", "riassunto", "revisione"]
+    }
+  },
+  "match_order": ["research", "draft"],
+  "fallback": null
+}
